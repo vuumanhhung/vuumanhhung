@@ -18,18 +18,19 @@ An independent desktop client that brings the Locket photo-sharing experience to
 ## Programming languages
 
 <!-- LANGUAGE_STATS_START -->
-**19 languages detected** across my GitHub projects.
+**20 languages detected** across my GitHub projects.
 
 | Language | Share |
 | :--- | ---: |
-| TypeScript | 68.9% |
-| JavaScript | 7.4% |
-| Python | 7.1% |
-| Swift | 4.9% |
-| PLpgSQL | 3.8% |
-| CSS | 2.8% |
+| TypeScript | 66.9% |
+| JavaScript | 7.2% |
+| Python | 6.8% |
+| Swift | 4.7% |
+| PLpgSQL | 3.7% |
+| Jupyter Notebook | 3.1% |
+| CSS | 2.7% |
 | HTML | 1.8% |
-| C++ | 1.5% |
+| C++ | 1.4% |
 | Go | 0.8% |
 | Shell | 0.4% |
 | Mermaid | 0.3% |

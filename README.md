@@ -22,17 +22,17 @@ An independent desktop client that brings the Locket photo-sharing experience to
 
 | Language | Share |
 | :--- | ---: |
-| TypeScript | 50.7% |
-| Jupyter Notebook | 21.0% |
-| Swift | 8.9% |
-| JavaScript | 5.5% |
-| Python | 5.3% |
-| PLpgSQL | 2.8% |
-| CSS | 2.1% |
-| HTML | 1.3% |
-| C++ | 1.1% |
-| Go | 0.6% |
-| Shell | 0.3% |
+| TypeScript | 43.1% |
+| Jupyter Notebook | 32.7% |
+| Swift | 7.6% |
+| JavaScript | 4.7% |
+| Python | 4.6% |
+| PLpgSQL | 2.4% |
+| CSS | 1.8% |
+| HTML | 1.1% |
+| C++ | 0.9% |
+| Go | 0.5% |
+| Shell | 0.2% |
 | Mermaid | 0.2% |
 | PowerShell | 0.1% |
 | CMake | 0.0% |
